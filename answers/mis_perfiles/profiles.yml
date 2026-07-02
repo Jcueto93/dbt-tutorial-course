@@ -1,0 +1,23 @@
+answers:
+  outputs:
+    dev:
+      dataset: dbt_cueto
+      job_execution_timeout_seconds: 300
+      job_retries: 1
+      location: US
+      method: oauth
+      priority: interactive
+      project: project-005652e7-1031-481f-b69
+      threads: 60
+      type: bigquery
+    production:
+      dataset: dbt_production
+      job_execution_timeout_seconds: 300
+      job_retries: 1
+      location: US
+      method: oauth
+      priority: interactive
+      project: project-005652e7-1031-481f-b69
+      threads: 60
+      type: bigquery
+  target: dev
